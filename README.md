@@ -3,11 +3,11 @@
 <p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/products/99pifa-tg-39?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_buy.png" alt="印尼 TG 号 ¥5.9 起" height="64"></a>
+  <a href="https://gg.tangping.icu/products/99pifa-tg-39?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_buy.png" alt="印尼 TG 号 ¥5.9 起" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_all.png" alt="全部 TG 号" height="64"></a>
+  <a href="https://gg.tangping.icu/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_all.png" alt="全部 TG 号" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/blog/tg-account-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_guide.png" alt="TG 购买指南" height="64"></a>
+  <a href="https://gg.tangping.icu/blog/tg-account-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tg-id"><img src="assets/id_guide.png" alt="TG 购买指南" height="64"></a>
 </p>
 
 <p align="center"><b>① 印尼 TG 号</b> ¥5.9 起 ｜ <b>② 全部 TG 号</b> 各国价格 ｜ <b>③ 购买指南</b> 国家/号龄/避坑</p>
@@ -22,7 +22,7 @@
 <tr><th>规格</th><th>价格参考</th><th>适合</th></tr>
 <tr><td>注册 1–30 天</td><td><b>¥5.9</b></td><td>临时登录、看看群</td></tr>
 </table>
-<p>目前站内印尼号主要是注册 1–30 天的新号；号龄、库存会变，以商品页实时价为准：<a href="https://nbid666.com/products/99pifa-tg-39?utm_source=github&utm_medium=repo&utm_campaign=tg-id">印尼 TG 号商品页</a>。</p>
+<p>目前站内印尼号主要是注册 1–30 天的新号；号龄、库存会变，以商品页实时价为准：<a href="https://gg.tangping.icu/products/99pifa-tg-39?utm_source=github&utm_medium=repo&utm_campaign=tg-id">印尼 TG 号商品页</a>。</p>
 
 <h2>印尼号适合谁</h2>
 <ul>
@@ -40,13 +40,13 @@
 <li>新号不要马上群发、狂加群；</li>
 <li>避免频繁换设备/换 IP。</li>
 </ol>
-<p>注册/验证码详细排查：<a href="https://nbid666.com/blog/telegram-register-no-code-2026">Telegram 注册收不到验证码</a>。</p>
+<p>注册/验证码详细排查：<a href="https://gg.tangping.icu/blog/telegram-register-no-code-2026">Telegram 注册收不到验证码</a>。</p>
 
 <h2>常见问题</h2>
 <p><b>Q：印尼号为什么便宜？</b><br>供给多、号龄短（多为注册 1–30 天），所以价格低；不代表功能少。</p>
 <p><b>Q：能登录网页版/电脑版吗？</b><br>能，首次登录需要手机验证码。</p>
 <p><b>Q：会被封吗？</b><br>任何号都有风险；新号 + 群发/异常 IP 最容易封。</p>
-<p><b>Q：在哪买？</b><br><b>nbid666.com</b>，TG 账号分类里找印尼。</p>
+<p><b>Q：在哪买？</b><br><b>gg.tangping.icu</b>，TG 账号分类里找印尼。</p>
 
 ---
 
